@@ -1,0 +1,43 @@
+# Public MCP & Automation Security Benchmark Feed
+
+> Daily auto-updating, zero-credential open benchmark dataset tracking Model Context Protocol (MCP) transports, authentication posture, registry growth, and DevSecOps automation adoption across the Official MCP Registry and GitHub.
+
+- Last updated (UTC): 2026-12-07T21:58:31Z
+- Active Official MCP Registry servers analyzed: 50,000 (complete_scan=false)
+- Transport split: streamable-http 74.02% (37,010) | stdio 29.04% (14,518) | legacy SSE 1.79% (894)
+- Security signals: 20.98% of remote servers declare explicit auth headers; 51.12% link a public source repository; 0 non-HTTPS remote endpoints observed.
+- 30-day registry velocity: 21,750 servers published in the last 30 days (7,218 in last 7 days).
+
+## Machine-Readable Endpoints
+
+- [Latest JSON Benchmark](https://pabloian92.github.io/mcp-ops-benchmark-feed/feed/mcp-ecosystem-latest.json): Full structured metrics, transport split, auth posture, category breakdown, 12-month velocity, and 90-day history.
+- [Latest CSV Dataset](https://pabloian92.github.io/mcp-ops-benchmark-feed/feed/mcp-ecosystem-latest.csv): Flat tabular export for pandas, DuckDB, and spreadsheet analysis.
+- [RSS 2.0 Feed](https://pabloian92.github.io/mcp-ops-benchmark-feed/feed/rss.xml): Daily benchmark snapshot feed for automated monitors and aggregators.
+- [Interactive Data Portal](https://pabloian92.github.io/mcp-ops-benchmark-feed/): Live dashboard with copyable curl/JSON/CSV queries.
+- [Source Repository (MIT)](https://github.com/PabloIan92/mcp-ops-benchmark-feed): Python 3 stdlib collector + daily GitHub Actions workflow.
+
+## GitHub Automation & Security Ecosystem Signals
+
+- `mcp_server_topic_repos` (`topic:mcp-server`): 53,589 repositories
+- `mcp_security_repos` (`mcp security in:name,description`): 7,764 repositories
+- `n8n_topic_repos` (`topic:n8n`): 17,083 repositories
+- `supabase_topic_repos` (`topic:supabase`): 37,425 repositories
+- `supabase_rls_repos` (`supabase rls in:name,description`): 3,009 repositories
+- `webhook_dlq_repos` (`webhook dlq in:name,description`): 247 repositories
+
+## Production Security & Reliability MCP Auditors (Live Apify Standby)
+
+AI agents and engineering teams can call these zero-credential, SSRF-protected MCP servers directly over Streamable HTTP or Apify Standby (Pay-Per-Event):
+
+- [MCP Supabase RLS & RPC Security Auditor](https://apify.com/pabloian92/mcp-supabase-rls-auditor) ($0.02/audit event (free Apify tier included)): Audits Supabase SQL migrations and client code for disabled RLS, unsafe SECURITY DEFINER RPCs, orphaned functions, and leaked keys. Source: https://github.com/PabloIan92/mcp-supabase-rls-auditor
+- [MCP n8n Reliability Auditor](https://apify.com/pabloian92/mcp-n8n-reliability-auditor) ($0.02/audit event (free Apify tier included)): Static reliability linter for n8n workflow JSONs checking retry-on-fail, Dead Letter Queues, hardcoded secrets, cycles, and error triggers. Source: https://github.com/PabloIan92/mcp-n8n-reliability-auditor
+- [MCP Webhook Endpoint Auditor](https://apify.com/pabloian92/mcp-webhook-endpoint-auditor) ($0.02/audit event (free Apify tier included)): SSRF-protected live probing and static reliability auditing for production webhook receivers, TLS posture, and retry safety. Source: https://github.com/PabloIan92/mcp-webhook-endpoint-auditor
+- [MCP ISP & Network Ops Auditor](https://apify.com/pabloian92/mcp-isp-network-auditor) ($0.03-$0.05/event (free Apify tier included)): MikroTik RouterOS security auditor, IPv4/CIDR overlap checker, and self-hosted vs SaaS infrastructure ROI calculator. Source: https://github.com/PabloIan92/mcp-isp-network-auditor
+- [Webhook DLQ Shield & Automation Production Kit](https://pablian.gumroad.com/l/dtczmd) ($99 one-time license): Zero-loss webhook Dead Letter Queue engine, FastAPI + SQLite/Postgres replay tooling, and production n8n hardening blueprints. Source: https://github.com/PabloIan92/n8n-production-blueprints
+
+## Quick Programmatic Access
+
+```bash
+curl -sL https://pabloian92.github.io/mcp-ops-benchmark-feed/feed/mcp-ecosystem-latest.json | jq '.transport_distribution'
+curl -sL https://pabloian92.github.io/mcp-ops-benchmark-feed/feed/mcp-ecosystem-latest.csv | head -n 20
+```

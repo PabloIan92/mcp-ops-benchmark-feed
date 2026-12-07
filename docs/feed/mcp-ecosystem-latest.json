@@ -1,0 +1,427 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_name": "Public MCP & Automation Security Benchmark Feed",
+  "generated_at": "2026-12-07T21:58:31Z",
+  "update_cadence": "daily (09:00 UTC via GitHub Actions)",
+  "license": "MIT",
+  "endpoints": {
+    "portal": "https://pabloian92.github.io/mcp-ops-benchmark-feed/",
+    "json": "https://pabloian92.github.io/mcp-ops-benchmark-feed/feed/mcp-ecosystem-latest.json",
+    "csv": "https://pabloian92.github.io/mcp-ops-benchmark-feed/feed/mcp-ecosystem-latest.csv",
+    "rss": "https://pabloian92.github.io/mcp-ops-benchmark-feed/feed/rss.xml",
+    "llms_txt": "https://pabloian92.github.io/mcp-ops-benchmark-feed/llms.txt"
+  },
+  "source_urls": {
+    "official_mcp_registry": "https://registry.modelcontextprotocol.io/v0.1/servers",
+    "github_search_api": "https://api.github.com/search/repositories"
+  },
+  "summary": {
+    "total_servers_analyzed": 50000,
+    "raw_entries_fetched": 50000,
+    "pages_fetched": 500,
+    "complete_registry_scan": false
+  },
+  "transport_distribution": {
+    "streamable_http": {
+      "count": 37010,
+      "percentage": 74.02
+    },
+    "stdio": {
+      "count": 14518,
+      "percentage": 29.04
+    },
+    "sse_legacy": {
+      "count": 894,
+      "percentage": 1.79
+    },
+    "remote_only": {
+      "count": 35132,
+      "percentage": 70.26
+    },
+    "local_only": {
+      "count": 11998,
+      "percentage": 24.0
+    },
+    "hybrid_remote_and_local": {
+      "count": 2520,
+      "percentage": 5.04
+    },
+    "unspecified": {
+      "count": 350,
+      "percentage": 0.7
+    }
+  },
+  "auth_and_security_patterns": {
+    "remote_servers_total": 37357,
+    "remote_with_explicit_auth_headers": {
+      "count": 7839,
+      "percentage_of_remotes": 20.98
+    },
+    "packaged_servers_total": 14718,
+    "packaged_with_secret_env_vars": {
+      "count": 5557,
+      "percentage_of_packaged": 37.76
+    },
+    "open_source_repo_linked": {
+      "count": 25558,
+      "percentage": 51.12
+    },
+    "website_url_present": {
+      "count": 38448,
+      "percentage": 76.9
+    },
+    "https_remote_endpoints": 38768,
+    "non_https_remote_endpoints": 0
+  },
+  "package_registries": [
+    {
+      "registry_type": "npm",
+      "package_count": 9519
+    },
+    {
+      "registry_type": "pypi",
+      "package_count": 3684
+    },
+    {
+      "registry_type": "mcpb",
+      "package_count": 1725
+    },
+    {
+      "registry_type": "oci",
+      "package_count": 1648
+    },
+    {
+      "registry_type": "nuget",
+      "package_count": 140
+    },
+    {
+      "registry_type": "cargo",
+      "package_count": 122
+    }
+  ],
+  "top_categories": [
+    {
+      "category": "Other / General",
+      "count": 13329,
+      "percentage": 26.66
+    },
+    {
+      "category": "Developer Tools & Code",
+      "count": 11866,
+      "percentage": 23.73
+    },
+    {
+      "category": "Web Search & Scraping",
+      "count": 6599,
+      "percentage": 13.2
+    },
+    {
+      "category": "DevOps & Infrastructure",
+      "count": 5760,
+      "percentage": 11.52
+    },
+    {
+      "category": "AI & Agent Orchestration",
+      "count": 5202,
+      "percentage": 10.4
+    },
+    {
+      "category": "Security & Auditing",
+      "count": 2934,
+      "percentage": 5.87
+    },
+    {
+      "category": "Finance & Commerce",
+      "count": 1595,
+      "percentage": 3.19
+    },
+    {
+      "category": "Productivity & Collaboration",
+      "count": 861,
+      "percentage": 1.72
+    },
+    {
+      "category": "Communication & CRM",
+      "count": 821,
+      "percentage": 1.64
+    },
+    {
+      "category": "Databases & Storage",
+      "count": 746,
+      "percentage": 1.49
+    },
+    {
+      "category": "Observability & Monitoring",
+      "count": 287,
+      "percentage": 0.57
+    }
+  ],
+  "registry_growth_snapshot": {
+    "published_last_7_days": 7218,
+    "published_last_30_days": 21750,
+    "published_last_90_days": 38176,
+    "monthly_publications": {
+      "2026-01": 145,
+      "2026-02": 429,
+      "2026-03": 673,
+      "2026-04": 879,
+      "2026-05": 1205,
+      "2026-06": 1486,
+      "2026-07": 2223,
+      "2026-08": 3073,
+      "2026-09": 4225,
+      "2026-10": 10082,
+      "2026-11": 17880,
+      "2026-12": 7134
+    }
+  },
+  "newest_servers": [
+    {
+      "name": "io.github.daniele-chiappa/gosidian",
+      "title": "gosidian",
+      "version": "2.185.0",
+      "transports": [
+        "streamable-http"
+      ],
+      "updated_at": "2026-12-07T21:59:07Z",
+      "repository_url": "https://github.com/daniele-chiappa/gosidian"
+    },
+    {
+      "name": "io.github.OakHell/llama-mcp-bridge",
+      "title": "llama-mcp-bridge",
+      "version": "1.11.0",
+      "transports": [
+        "stdio"
+      ],
+      "updated_at": "2026-12-07T21:58:55Z",
+      "repository_url": "https://github.com/OakHell/llama-mcp-bridge"
+    },
+    {
+      "name": "io.github.KastyZ/ai-advisory-committee",
+      "title": "AI Advisory Consulting Committee",
+      "version": "1.1.0",
+      "transports": [
+        "stdio"
+      ],
+      "updated_at": "2026-12-07T21:56:45Z",
+      "repository_url": "https://github.com/KastyZ/ai-advisory-mcp"
+    },
+    {
+      "name": "io.github.aventurevc/aventure-mcp",
+      "title": "aVenture",
+      "version": "0.8.568",
+      "transports": [
+        "streamable-http"
+      ],
+      "updated_at": "2026-12-07T21:53:27Z",
+      "repository_url": "https://github.com/aventurevc/aventure-mcp"
+    },
+    {
+      "name": "com.thumbnailup/thumbnailup",
+      "title": "ThumbnailUp",
+      "version": "0.2.0",
+      "transports": [
+        "streamable-http"
+      ],
+      "updated_at": "2026-12-07T21:53:19Z",
+      "repository_url": null
+    },
+    {
+      "name": "com.nati-global/perform",
+      "title": "NATI Perform",
+      "version": "1.0.1",
+      "transports": [
+        "streamable-http"
+      ],
+      "updated_at": "2026-12-07T21:52:43Z",
+      "repository_url": null
+    },
+    {
+      "name": "com.bypupila/portfolio",
+      "title": "BY PUPILA Portfolio",
+      "version": "1.0.0",
+      "transports": [
+        "streamable-http"
+      ],
+      "updated_at": "2026-12-07T21:52:36Z",
+      "repository_url": null
+    },
+    {
+      "name": "io.engineeringleaders/profile-strength",
+      "title": "Engineering Profile Strength",
+      "version": "0.2.1",
+      "transports": [
+        "streamable-http"
+      ],
+      "updated_at": "2026-12-07T21:51:42Z",
+      "repository_url": null
+    },
+    {
+      "name": "io.github.can4hou6joeng4/boss-agent-cli",
+      "title": "boss-agent-cli",
+      "version": "3.9.96",
+      "transports": [
+        "stdio"
+      ],
+      "updated_at": "2026-12-07T21:50:51Z",
+      "repository_url": "https://github.com/can4hou6joeng4/boss-agent-cli"
+    },
+    {
+      "name": "io.github.Moayo-app/ontoflow",
+      "title": "io.github.Moayo-app/ontoflow",
+      "version": "1.5.0",
+      "transports": [
+        "streamable-http",
+        "stdio"
+      ],
+      "updated_at": "2026-12-07T21:50:02Z",
+      "repository_url": "https://github.com/Moayo-app/ontoflow-obsidian"
+    },
+    {
+      "name": "io.github.basethic/cube-tts-mcp",
+      "title": "Cube TTS MCP",
+      "version": "0.5.8-registry.1",
+      "transports": [
+        "streamable-http"
+      ],
+      "updated_at": "2026-12-07T21:49:10Z",
+      "repository_url": "https://github.com/basethic/cube-tts-mcp"
+    },
+    {
+      "name": "app.sagamail/sagamail",
+      "title": "SagaMail",
+      "version": "0.5.0",
+      "transports": [
+        "stdio"
+      ],
+      "updated_at": "2026-12-07T21:48:52Z",
+      "repository_url": "https://github.com/vohux-dev/sagamail-plugin"
+    },
+    {
+      "name": "com.plainerror/plainerror",
+      "title": "PlainError",
+      "version": "0.5.50",
+      "transports": [
+        "streamable-http"
+      ],
+      "updated_at": "2026-12-07T21:48:41Z",
+      "repository_url": null
+    },
+    {
+      "name": "dev.sceneagent/sceneagent",
+      "title": "SceneAgent: Real2Sim Scenes for Isaac Sim, MuJoCo and USD",
+      "version": "1.0.3",
+      "transports": [
+        "streamable-http"
+      ],
+      "updated_at": "2026-12-07T21:48:13Z",
+      "repository_url": "https://github.com/lukehollis/sceneagent-mcp"
+    },
+    {
+      "name": "app.tidetrade/tidetrade",
+      "title": "TideTrade",
+      "version": "1.3.0",
+      "transports": [
+        "streamable-http"
+      ],
+      "updated_at": "2026-12-07T21:47:52Z",
+      "repository_url": null
+    }
+  ],
+  "github_ecosystem_signals": {
+    "authenticated": true,
+    "metrics": {
+      "mcp_server_topic_repos": {
+        "query": "topic:mcp-server",
+        "label": "Public GitHub repositories tagged topic:mcp-server",
+        "repo_count": 53589,
+        "status": "live"
+      },
+      "mcp_security_repos": {
+        "query": "mcp security in:name,description",
+        "label": "Public GitHub repositories mentioning MCP security",
+        "repo_count": 7764,
+        "status": "live"
+      },
+      "n8n_topic_repos": {
+        "query": "topic:n8n",
+        "label": "Public GitHub repositories tagged topic:n8n",
+        "repo_count": 17083,
+        "status": "live"
+      },
+      "supabase_topic_repos": {
+        "query": "topic:supabase",
+        "label": "Public GitHub repositories tagged topic:supabase",
+        "repo_count": 37425,
+        "status": "live"
+      },
+      "supabase_rls_repos": {
+        "query": "supabase rls in:name,description",
+        "label": "Public GitHub repositories focused on Supabase RLS",
+        "repo_count": 3009,
+        "status": "live"
+      },
+      "webhook_dlq_repos": {
+        "query": "webhook dlq in:name,description",
+        "label": "Public GitHub repositories focused on webhook DLQ/reliability",
+        "repo_count": 247,
+        "status": "live"
+      }
+    }
+  },
+  "history": [
+    {
+      "date": "2026-12-07",
+      "generated_at": "2026-12-07T21:58:31Z",
+      "total_servers_analyzed": 50000,
+      "streamable_http_pct": 74.02,
+      "stdio_pct": 29.04,
+      "published_last_30_days": 21750,
+      "mcp_server_topic_repos": 53589,
+      "mcp_security_repos": 7764,
+      "supabase_rls_repos": 3009
+    }
+  ],
+  "recommended_auditors": [
+    {
+      "name": "MCP Supabase RLS & RPC Security Auditor",
+      "kind": "Apify Standby MCP Server (Pay-Per-Event)",
+      "pricing": "$0.02/audit event (free Apify tier included)",
+      "url": "https://apify.com/pabloian92/mcp-supabase-rls-auditor",
+      "repo_url": "https://github.com/PabloIan92/mcp-supabase-rls-auditor",
+      "summary": "Audits Supabase SQL migrations and client code for disabled RLS, unsafe SECURITY DEFINER RPCs, orphaned functions, and leaked keys."
+    },
+    {
+      "name": "MCP n8n Reliability Auditor",
+      "kind": "Apify Standby MCP Server (Pay-Per-Event)",
+      "pricing": "$0.02/audit event (free Apify tier included)",
+      "url": "https://apify.com/pabloian92/mcp-n8n-reliability-auditor",
+      "repo_url": "https://github.com/PabloIan92/mcp-n8n-reliability-auditor",
+      "summary": "Static reliability linter for n8n workflow JSONs checking retry-on-fail, Dead Letter Queues, hardcoded secrets, cycles, and error triggers."
+    },
+    {
+      "name": "MCP Webhook Endpoint Auditor",
+      "kind": "Apify Standby MCP Server (Pay-Per-Event)",
+      "pricing": "$0.02/audit event (free Apify tier included)",
+      "url": "https://apify.com/pabloian92/mcp-webhook-endpoint-auditor",
+      "repo_url": "https://github.com/PabloIan92/mcp-webhook-endpoint-auditor",
+      "summary": "SSRF-protected live probing and static reliability auditing for production webhook receivers, TLS posture, and retry safety."
+    },
+    {
+      "name": "MCP ISP & Network Ops Auditor",
+      "kind": "Apify Standby MCP Server (Pay-Per-Event)",
+      "pricing": "$0.03-$0.05/event (free Apify tier included)",
+      "url": "https://apify.com/pabloian92/mcp-isp-network-auditor",
+      "repo_url": "https://github.com/PabloIan92/mcp-isp-network-auditor",
+      "summary": "MikroTik RouterOS security auditor, IPv4/CIDR overlap checker, and self-hosted vs SaaS infrastructure ROI calculator."
+    },
+    {
+      "name": "Webhook DLQ Shield & Automation Production Kit",
+      "kind": "Self-Hosted Blueprint & Production Kit",
+      "pricing": "$99 one-time license",
+      "url": "https://pablian.gumroad.com/l/dtczmd",
+      "repo_url": "https://github.com/PabloIan92/n8n-production-blueprints",
+      "summary": "Zero-loss webhook Dead Letter Queue engine, FastAPI + SQLite/Postgres replay tooling, and production n8n hardening blueprints."
+    }
+  ]
+}

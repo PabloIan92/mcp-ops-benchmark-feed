@@ -1,0 +1,46 @@
+name: Daily MCP Benchmark Feed Refresh
+
+on:
+  schedule:
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Refresh benchmark datasets (JSON, CSV, RSS, llms.txt, HTML)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/build_feed.py --docs-dir docs --max-pages 500 --max-seconds 240
+
+      - name: Verify generated JSON and RSS validity
+        run: |
+          python3 -c "import json, xml.etree.ElementTree as ET; d = json.load(open('docs/feed/mcp-ecosystem-latest.json')); assert d['summary']['total_servers_analyzed'] > 0; ET.parse('docs/feed/rss.xml'); print('Verified servers:', d['summary']['total_servers_analyzed'])"
+
+      - name: Commit and push updated datasets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/
+          if git diff --cached --quiet; then
+            echo "No dataset changes to commit."
+          else
+            git commit -m "chore(feed): daily MCP ecosystem benchmark refresh ($(date -u +%Y-%m-%d))"
+            git push
+          fi
