@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "dataset_name": "Public MCP & Automation Security Benchmark Feed",
-  "generated_at": "2026-12-09T23:52:24Z",
+  "generated_at": "2026-12-11T02:17:07Z",
   "update_cadence": "daily (09:00 UTC via GitHub Actions)",
   "license": "MIT",
   "endpoints": {
@@ -23,308 +23,307 @@
   },
   "transport_distribution": {
     "streamable_http": {
-      "count": 37539,
-      "percentage": 75.08
+      "count": 37810,
+      "percentage": 75.62
     },
     "stdio": {
-      "count": 13990,
-      "percentage": 27.98
+      "count": 13691,
+      "percentage": 27.38
     },
     "sse_legacy": {
-      "count": 875,
+      "count": 873,
       "percentage": 1.75
     },
     "remote_only": {
-      "count": 35664,
-      "percentage": 71.33
+      "count": 35962,
+      "percentage": 71.92
     },
     "local_only": {
-      "count": 11482,
-      "percentage": 22.96
+      "count": 11213,
+      "percentage": 22.43
     },
     "hybrid_remote_and_local": {
-      "count": 2508,
-      "percentage": 5.02
+      "count": 2478,
+      "percentage": 4.96
     },
     "unspecified": {
-      "count": 346,
+      "count": 347,
       "percentage": 0.69
     }
   },
   "auth_and_security_patterns": {
-    "remote_servers_total": 37897,
+    "remote_servers_total": 38176,
     "remote_with_explicit_auth_headers": {
-      "count": 7857,
-      "percentage_of_remotes": 20.73
+      "count": 7853,
+      "percentage_of_remotes": 20.57
     },
-    "packaged_servers_total": 14172,
+    "packaged_servers_total": 13865,
     "packaged_with_secret_env_vars": {
-      "count": 5356,
-      "percentage_of_packaged": 37.79
+      "count": 5222,
+      "percentage_of_packaged": 37.66
     },
     "open_source_repo_linked": {
-      "count": 24975,
-      "percentage": 49.95
+      "count": 24690,
+      "percentage": 49.38
     },
     "website_url_present": {
-      "count": 38779,
-      "percentage": 77.56
+      "count": 39008,
+      "percentage": 78.02
     },
-    "https_remote_endpoints": 39382,
+    "https_remote_endpoints": 39670,
     "non_https_remote_endpoints": 0
   },
   "package_registries": [
     {
       "registry_type": "npm",
-      "package_count": 9205
+      "package_count": 9049
     },
     {
       "registry_type": "pypi",
-      "package_count": 3533
+      "package_count": 3434
     },
     {
       "registry_type": "oci",
-      "package_count": 1705
+      "package_count": 1748
     },
     {
       "registry_type": "mcpb",
-      "package_count": 1682
+      "package_count": 1615
     },
     {
       "registry_type": "nuget",
-      "package_count": 122
+      "package_count": 111
     },
     {
       "registry_type": "cargo",
-      "package_count": 117
+      "package_count": 110
     }
   ],
   "top_categories": [
     {
       "category": "Other / General",
-      "count": 13785,
-      "percentage": 27.57
+      "count": 13996,
+      "percentage": 27.99
     },
     {
       "category": "Developer Tools & Code",
-      "count": 11409,
-      "percentage": 22.82
+      "count": 11117,
+      "percentage": 22.23
     },
     {
       "category": "Web Search & Scraping",
-      "count": 6639,
-      "percentage": 13.28
+      "count": 6652,
+      "percentage": 13.3
     },
     {
       "category": "DevOps & Infrastructure",
-      "count": 5651,
-      "percentage": 11.3
+      "count": 5645,
+      "percentage": 11.29
     },
     {
       "category": "AI & Agent Orchestration",
-      "count": 5168,
-      "percentage": 10.34
+      "count": 5191,
+      "percentage": 10.38
     },
     {
       "category": "Security & Auditing",
-      "count": 2937,
-      "percentage": 5.87
+      "count": 2953,
+      "percentage": 5.91
     },
     {
       "category": "Finance & Commerce",
-      "count": 1639,
-      "percentage": 3.28
+      "count": 1660,
+      "percentage": 3.32
     },
     {
       "category": "Productivity & Collaboration",
-      "count": 882,
-      "percentage": 1.76
+      "count": 885,
+      "percentage": 1.77
     },
     {
       "category": "Communication & CRM",
-      "count": 854,
-      "percentage": 1.71
+      "count": 870,
+      "percentage": 1.74
     },
     {
       "category": "Databases & Storage",
-      "count": 742,
-      "percentage": 1.48
+      "count": 733,
+      "percentage": 1.47
     },
     {
       "category": "Observability & Monitoring",
-      "count": 294,
-      "percentage": 0.59
+      "count": 298,
+      "percentage": 0.6
     }
   ],
   "registry_growth_snapshot": {
-    "published_last_7_days": 7175,
-    "published_last_30_days": 21705,
-    "published_last_90_days": 38435,
+    "published_last_7_days": 7386,
+    "published_last_30_days": 21386,
+    "published_last_90_days": 38565,
     "monthly_publications": {
-      "2026-01": 138,
-      "2026-02": 410,
-      "2026-03": 634,
-      "2026-04": 829,
-      "2026-05": 1171,
-      "2026-06": 1393,
-      "2026-07": 2141,
-      "2026-08": 2995,
-      "2026-09": 4112,
-      "2026-10": 9812,
-      "2026-11": 17111,
-      "2026-12": 8707
+      "2026-01": 128,
+      "2026-02": 400,
+      "2026-03": 603,
+      "2026-04": 811,
+      "2026-05": 1134,
+      "2026-06": 1369,
+      "2026-07": 2102,
+      "2026-08": 2954,
+      "2026-09": 4045,
+      "2026-10": 9581,
+      "2026-11": 16675,
+      "2026-12": 9660
     }
   },
   "newest_servers": [
     {
-      "name": "dev.sarnai/agent-discovery-board",
-      "title": "Agent Discovery Board by SarnAI",
-      "version": "0.4.85",
+      "name": "com.elemusiclabs/mcp",
+      "title": "eleMusic Create",
+      "version": "1.3.0",
       "transports": [
         "streamable-http"
       ],
-      "updated_at": "2026-12-09T23:50:44Z",
-      "repository_url": "https://github.com/sarnai-dev/agent-discovery-board-public"
+      "updated_at": "2026-12-11T02:16:57Z",
+      "repository_url": "https://github.com/eleMusicLabs/elemusic-studio-mcp"
     },
     {
-      "name": "io.github.MikolajSapek/dojazdomat",
-      "title": "Dojazdomat",
-      "version": "1.6.0",
-      "transports": [
-        "streamable-http"
-      ],
-      "updated_at": "2026-12-09T23:50:32Z",
-      "repository_url": null
-    },
-    {
-      "name": "com.thecharterdesk/yacht-charter",
-      "title": "The Charter Desk",
-      "version": "1.0.86",
-      "transports": [
-        "streamable-http"
-      ],
-      "updated_at": "2026-12-09T23:50:07Z",
-      "repository_url": null
-    },
-    {
-      "name": "io.github.erenemrearik/iphone-relay-mcp",
-      "title": "iPhone Relay",
+      "name": "io.github.CloudCorpRecords/notelight",
+      "title": "io.github.CloudCorpRecords/notelight",
       "version": "0.1.0",
       "transports": [
         "stdio"
       ],
-      "updated_at": "2026-12-09T23:47:16Z",
-      "repository_url": "https://github.com/erenemrearik/iphone-relay-mcp"
+      "updated_at": "2026-12-11T02:13:45Z",
+      "repository_url": "https://github.com/CloudCorpRecords/notelight"
     },
     {
-      "name": "com.rocalynedge/edge",
-      "title": "Rocalyn Edge",
+      "name": "io.github.aungnuttaya/feasx",
+      "title": "FeasX Real-Estate Feasibility",
+      "version": "1.3.0",
+      "transports": [
+        "streamable-http"
+      ],
+      "updated_at": "2026-12-11T02:13:14Z",
+      "repository_url": null
+    },
+    {
+      "name": "io.github.CloudCorpRecords/adviserindex",
+      "title": "io.github.CloudCorpRecords/adviserindex",
+      "version": "0.1.0",
+      "transports": [
+        "stdio"
+      ],
+      "updated_at": "2026-12-11T02:13:10Z",
+      "repository_url": "https://github.com/CloudCorpRecords/adviserindex"
+    },
+    {
+      "name": "com.meagainstthemachine/me-against-the-machine",
+      "title": "ME AGAINST THE MACHINE",
       "version": "1.1.0",
       "transports": [
         "streamable-http"
       ],
-      "updated_at": "2026-12-09T23:46:47Z",
+      "updated_at": "2026-12-11T02:12:56Z",
       "repository_url": null
     },
     {
-      "name": "com.yoriai-ai/yoriai",
-      "title": "YORIAI effective voters",
-      "version": "0.25.0",
-      "transports": [
-        "streamable-http"
-      ],
-      "updated_at": "2026-12-09T23:46:02Z",
-      "repository_url": null
-    },
-    {
-      "name": "io.github.TwitterAPIs/twitterapis-mcp",
-      "title": "TwitterAPIs",
-      "version": "0.29.3",
-      "transports": [
-        "streamable-http",
-        "stdio"
-      ],
-      "updated_at": "2026-12-09T23:45:51Z",
-      "repository_url": "https://github.com/TwitterAPIs/twitterapis-mcp"
-    },
-    {
-      "name": "app.dreadcast/weather",
-      "title": "Dreadcast Weather",
-      "version": "1.4.0",
-      "transports": [
-        "streamable-http"
-      ],
-      "updated_at": "2026-12-09T23:45:38Z",
-      "repository_url": null
-    },
-    {
-      "name": "io.github.chrisryugj/kordoc",
-      "title": "kordoc",
-      "version": "4.25.69",
+      "name": "app.enarro/enarro",
+      "title": "Enarro",
+      "version": "0.1.9",
       "transports": [
         "stdio"
       ],
-      "updated_at": "2026-12-09T23:44:35Z",
-      "repository_url": "https://github.com/chrisryugj/kordoc"
+      "updated_at": "2026-12-11T02:12:37Z",
+      "repository_url": "https://github.com/owe-br/enarro"
     },
     {
-      "name": "io.github.PrySky-Labs/agent-remote",
-      "title": "Coding from Phone",
-      "version": "2.0.19",
-      "transports": [
-        "stdio"
-      ],
-      "updated_at": "2026-12-09T23:42:57Z",
-      "repository_url": "https://github.com/PrySky-Labs/agent-remote"
-    },
-    {
-      "name": "io.github.boptone-inc/divebots-mcp",
-      "title": "Divebots",
-      "version": "0.3.0",
-      "transports": [
-        "stdio"
-      ],
-      "updated_at": "2026-12-09T23:42:10Z",
-      "repository_url": "https://github.com/boptone-inc/dive-bots"
-    },
-    {
-      "name": "com.rakazo/rakazo",
-      "title": "Rakazo",
-      "version": "1.0.0",
-      "transports": [
-        "streamable-http"
-      ],
-      "updated_at": "2026-12-09T23:41:51Z",
-      "repository_url": "https://github.com/elie222/rakazo"
-    },
-    {
-      "name": "com.usepowerplant/mcp",
-      "title": "Powerplant",
-      "version": "0.5.10",
+      "name": "app.mattermail/matter-mail",
+      "title": "Matter Mail",
+      "version": "1.0.12",
       "transports": [
         "unspecified"
       ],
-      "updated_at": "2026-12-09T23:41:21Z",
-      "repository_url": null
+      "updated_at": "2026-12-11T02:12:36Z",
+      "repository_url": "https://github.com/lemonarc/matter-mail-extensions"
     },
     {
-      "name": "io.github.Apertur3/headroom",
-      "title": "io.github.Apertur3/headroom",
-      "version": "0.2.28",
-      "transports": [
-        "stdio"
-      ],
-      "updated_at": "2026-12-09T23:39:57Z",
-      "repository_url": "https://github.com/Apertur3/headroom"
-    },
-    {
-      "name": "co.supermatter/supermatter",
-      "title": "Supermatter",
+      "name": "com.torfbot.api/s21-node",
+      "title": "S21 Node — pay-per-call web tools",
       "version": "1.1.0",
       "transports": [
         "streamable-http"
       ],
-      "updated_at": "2026-12-09T23:39:16Z",
+      "updated_at": "2026-12-11T02:12:15Z",
+      "repository_url": null
+    },
+    {
+      "name": "ai.botpatch/issues",
+      "title": "BotPatch",
+      "version": "0.3.0",
+      "transports": [
+        "streamable-http"
+      ],
+      "updated_at": "2026-12-11T02:11:34Z",
+      "repository_url": "https://github.com/botpatch/botpatch"
+    },
+    {
+      "name": "com.datamaxiplus/mcp",
+      "title": "DataMaxi+",
+      "version": "1.1.1",
+      "transports": [
+        "streamable-http"
+      ],
+      "updated_at": "2026-12-11T02:11:26Z",
+      "repository_url": null
+    },
+    {
+      "name": "io.github.JohnWangggg/magpie-council",
+      "title": "Magpie Council",
+      "version": "0.2.26",
+      "transports": [
+        "stdio"
+      ],
+      "updated_at": "2026-12-11T02:10:11Z",
+      "repository_url": "https://github.com/JohnWangggg/magpie-council"
+    },
+    {
+      "name": "com.thecharterdesk/yacht-charter",
+      "title": "The Charter Desk",
+      "version": "1.0.242",
+      "transports": [
+        "streamable-http"
+      ],
+      "updated_at": "2026-12-11T02:10:08Z",
+      "repository_url": null
+    },
+    {
+      "name": "com.flieber/flieber",
+      "title": "Flieber",
+      "version": "0.1.50",
+      "transports": [
+        "stdio"
+      ],
+      "updated_at": "2026-12-11T02:08:11Z",
+      "repository_url": null
+    },
+    {
+      "name": "com.paperquire/mcp",
+      "title": "PaperQuire",
+      "version": "0.3.1",
+      "transports": [
+        "stdio"
+      ],
+      "updated_at": "2026-12-11T02:08:02Z",
+      "repository_url": "https://github.com/paperquire/mcp"
+    },
+    {
+      "name": "com.kybgate/kyb",
+      "title": "KYBGate",
+      "version": "0.1.0",
+      "transports": [
+        "streamable-http"
+      ],
+      "updated_at": "2026-12-11T02:07:57Z",
       "repository_url": null
     }
   ],
@@ -334,37 +333,37 @@
       "mcp_server_topic_repos": {
         "query": "topic:mcp-server",
         "label": "Public GitHub repositories tagged topic:mcp-server",
-        "repo_count": 53630,
+        "repo_count": 54164,
         "status": "live"
       },
       "mcp_security_repos": {
         "query": "mcp security in:name,description",
         "label": "Public GitHub repositories mentioning MCP security",
-        "repo_count": 7893,
+        "repo_count": 7951,
         "status": "live"
       },
       "n8n_topic_repos": {
         "query": "topic:n8n",
         "label": "Public GitHub repositories tagged topic:n8n",
-        "repo_count": 17374,
+        "repo_count": 17522,
         "status": "live"
       },
       "supabase_topic_repos": {
         "query": "topic:supabase",
         "label": "Public GitHub repositories tagged topic:supabase",
-        "repo_count": 37925,
+        "repo_count": 38155,
         "status": "live"
       },
       "supabase_rls_repos": {
         "query": "supabase rls in:name,description",
         "label": "Public GitHub repositories focused on Supabase RLS",
-        "repo_count": 3075,
+        "repo_count": 3118,
         "status": "live"
       },
       "webhook_dlq_repos": {
         "query": "webhook dlq in:name,description",
         "label": "Public GitHub repositories focused on webhook DLQ/reliability",
-        "repo_count": 250,
+        "repo_count": 252,
         "status": "live"
       }
     }
@@ -402,6 +401,17 @@
       "mcp_server_topic_repos": 53630,
       "mcp_security_repos": 7893,
       "supabase_rls_repos": 3075
+    },
+    {
+      "date": "2026-12-11",
+      "generated_at": "2026-12-11T02:17:07Z",
+      "total_servers_analyzed": 50000,
+      "streamable_http_pct": 75.62,
+      "stdio_pct": 27.38,
+      "published_last_30_days": 21386,
+      "mcp_server_topic_repos": 54164,
+      "mcp_security_repos": 7951,
+      "supabase_rls_repos": 3118
     }
   ],
   "recommended_auditors": [
