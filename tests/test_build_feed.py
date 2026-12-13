@@ -241,6 +241,8 @@ class TestBuildFeed(unittest.TestCase):
             self.assertEqual(parsed_json["schema_version"], build_feed.SCHEMA_VERSION)
             html_body = paths["index_html"].read_text(encoding="utf-8")
             self.assertIn("<!DOCTYPE html>", html_body)
+            self.assertIn("http-equiv=\"Content-Security-Policy\"", html_body)
+            self.assertIn("name=\"referrer\" content=\"strict-origin-when-cross-origin\"", html_body)
             self.assertIn("MCP &amp; Automation Security Benchmark Feed", html_body)
             self.assertIn("https://pablian.gumroad.com/l/dtczmd", html_body)
             self.assertNotIn(Path.home().as_posix(), html_body)
