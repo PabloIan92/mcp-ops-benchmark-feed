@@ -2,11 +2,11 @@
 
 > Daily auto-updating, zero-credential open benchmark dataset tracking Model Context Protocol (MCP) transports, authentication posture, registry growth, and DevSecOps automation adoption across the Official MCP Registry and GitHub.
 
-- Last updated (UTC): 2026-12-13T00:50:56Z
+- Last updated (UTC): 2026-12-14T00:27:48Z
 - Active Official MCP Registry servers analyzed: 50,000 (complete_scan=false)
-- Transport split: streamable-http 77.1% (38,548) | stdio 26.24% (13,118) | legacy SSE 1.69% (845)
-- Security signals: 20.13% of remote servers declare explicit auth headers; 47.93% link a public source repository; 0 non-HTTPS remote endpoints observed.
-- 30-day registry velocity: 21,611 servers published in the last 30 days (7,860 in last 7 days).
+- Transport split: streamable-http 77.41% (38,705) | stdio 25.59% (12,797) | legacy SSE 1.69% (844)
+- Security signals: 20.14% of remote servers declare explicit auth headers; 47.37% link a public source repository; 0 non-HTTPS remote endpoints observed.
+- 30-day registry velocity: 21,468 servers published in the last 30 days (7,750 in last 7 days).
 
 ## Machine-Readable Endpoints
 
@@ -18,11 +18,11 @@
 
 ## GitHub Automation & Security Ecosystem Signals
 
-- `mcp_server_topic_repos` (`topic:mcp-server`): 55,123 repositories
-- `mcp_security_repos` (`mcp security in:name,description`): 8,057 repositories
-- `n8n_topic_repos` (`topic:n8n`): 17,736 repositories
-- `supabase_topic_repos` (`topic:supabase`): 38,574 repositories
-- `supabase_rls_repos` (`supabase rls in:name,description`): 3,168 repositories
+- `mcp_server_topic_repos` (`topic:mcp-server`): 55,588 repositories
+- `mcp_security_repos` (`mcp security in:name,description`): 8,110 repositories
+- `n8n_topic_repos` (`topic:n8n`): 17,822 repositories
+- `supabase_topic_repos` (`topic:supabase`): 38,789 repositories
+- `supabase_rls_repos` (`supabase rls in:name,description`): 3,202 repositories
 - `webhook_dlq_repos` (`webhook dlq in:name,description`): 259 repositories
 
 ## Production Security & Reliability MCP Auditors (Live Apify Standby)
