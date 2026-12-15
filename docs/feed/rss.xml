@@ -6,7 +6,14 @@
     <atom:link href="https://pabloian92.github.io/mcp-ops-benchmark-feed/feed/rss.xml" rel="self" type="application/rss+xml" />
     <description>Daily machine-readable telemetry from the Official MCP Registry and public GitHub DevSecOps/automation repositories.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:27:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:02:20 +0000</lastBuildDate>
+    <item>
+      <title>MCP Ecosystem Security Benchmark — 2026-12-15 (50,000 servers)</title>
+      <link>https://pabloian92.github.io/mcp-ops-benchmark-feed/feed/mcp-ecosystem-latest.json</link>
+      <guid isPermaLink="false">mcp-ops-feed-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 06:02:20 +0000</pubDate>
+      <description>Daily MCP &amp; Automation Security Benchmark snapshot (2026-12-15): 50,000 active Official MCP Registry servers analyzed; streamable-http share 78.38%, stdio share 24.58%; 21,779 servers published in the last 30 days. GitHub signals: topic:mcp-server=56294, mcp-security=8166, supabase-rls=3239. JSON: https://pabloian92.github.io/mcp-ops-benchmark-feed/feed/mcp-ecosystem-latest.json | CSV: https://pabloian92.github.io/mcp-ops-benchmark-feed/feed/mcp-ecosystem-latest.csv</description>
+    </item>
     <item>
       <title>MCP Ecosystem Security Benchmark — 2026-12-14 (50,000 servers)</title>
       <link>https://pabloian92.github.io/mcp-ops-benchmark-feed/feed/mcp-ecosystem-latest.json</link>
