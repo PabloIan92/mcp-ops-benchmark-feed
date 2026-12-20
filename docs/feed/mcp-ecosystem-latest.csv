@@ -1,56 +1,56 @@
 section,metric,value,percentage,unit,generated_at
-summary,total_servers_analyzed,50000,100.0,servers,2026-12-19T14:51:04Z
-summary,pages_fetched,500,,pages,2026-12-19T14:51:04Z
-summary,complete_registry_scan,false,,boolean,2026-12-19T14:51:04Z
-transport_distribution,streamable_http,40883,81.77,servers,2026-12-19T14:51:04Z
-transport_distribution,stdio,10512,21.02,servers,2026-12-19T14:51:04Z
-transport_distribution,sse_legacy,799,1.6,servers,2026-12-19T14:51:04Z
-transport_distribution,remote_only,39174,78.35,servers,2026-12-19T14:51:04Z
-transport_distribution,local_only,8217,16.43,servers,2026-12-19T14:51:04Z
-transport_distribution,hybrid_remote_and_local,2295,4.59,servers,2026-12-19T14:51:04Z
-transport_distribution,unspecified,314,0.63,servers,2026-12-19T14:51:04Z
-auth_security,remote_servers_total,41307,,servers,2026-12-19T14:51:04Z
-auth_security,remote_with_explicit_auth_headers,8372,20.27,servers,2026-12-19T14:51:04Z
-auth_security,packaged_servers_total,10628,,servers,2026-12-19T14:51:04Z
-auth_security,packaged_with_secret_env_vars,3982,37.47,servers,2026-12-19T14:51:04Z
-auth_security,open_source_repo_linked,21827,43.65,servers,2026-12-19T14:51:04Z
-auth_security,https_remote_endpoints,42897,,endpoints,2026-12-19T14:51:04Z
-auth_security,non_https_remote_endpoints,0,,endpoints,2026-12-19T14:51:04Z
-package_registries,npm,6942,,packages,2026-12-19T14:51:04Z
-package_registries,pypi,2547,,packages,2026-12-19T14:51:04Z
-package_registries,oci,1682,,packages,2026-12-19T14:51:04Z
-package_registries,mcpb,1171,,packages,2026-12-19T14:51:04Z
-package_registries,nuget,89,,packages,2026-12-19T14:51:04Z
-package_registries,cargo,76,,packages,2026-12-19T14:51:04Z
-top_categories,Other / General,16386,32.77,servers,2026-12-19T14:51:04Z
-top_categories,Developer Tools & Code,9145,18.29,servers,2026-12-19T14:51:04Z
-top_categories,Web Search & Scraping,6800,13.6,servers,2026-12-19T14:51:04Z
-top_categories,AI & Agent Orchestration,4991,9.98,servers,2026-12-19T14:51:04Z
-top_categories,DevOps & Infrastructure,4856,9.71,servers,2026-12-19T14:51:04Z
-top_categories,Security & Auditing,2964,5.93,servers,2026-12-19T14:51:04Z
-top_categories,Finance & Commerce,1887,3.77,servers,2026-12-19T14:51:04Z
-top_categories,Productivity & Collaboration,998,2.0,servers,2026-12-19T14:51:04Z
-top_categories,Communication & CRM,972,1.94,servers,2026-12-19T14:51:04Z
-top_categories,Databases & Storage,660,1.32,servers,2026-12-19T14:51:04Z
-top_categories,Observability & Monitoring,341,0.68,servers,2026-12-19T14:51:04Z
-registry_growth,published_last_7_days,8311,,servers,2026-12-19T14:51:04Z
-registry_growth,published_last_30_days,22386,,servers,2026-12-19T14:51:04Z
-registry_growth,published_last_90_days,40014,,servers,2026-12-19T14:51:04Z
-monthly_publications,2026-01,81,,servers,2026-12-19T14:51:04Z
-monthly_publications,2026-02,299,,servers,2026-12-19T14:51:04Z
-monthly_publications,2026-03,395,,servers,2026-12-19T14:51:04Z
-monthly_publications,2026-04,564,,servers,2026-12-19T14:51:04Z
-monthly_publications,2026-05,893,,servers,2026-12-19T14:51:04Z
-monthly_publications,2026-06,1013,,servers,2026-12-19T14:51:04Z
-monthly_publications,2026-07,1709,,servers,2026-12-19T14:51:04Z
-monthly_publications,2026-08,2553,,servers,2026-12-19T14:51:04Z
-monthly_publications,2026-09,3583,,servers,2026-12-19T14:51:04Z
-monthly_publications,2026-10,8205,,servers,2026-12-19T14:51:04Z
-monthly_publications,2026-11,13849,,servers,2026-12-19T14:51:04Z
-monthly_publications,2026-12,16419,,servers,2026-12-19T14:51:04Z
-github_ecosystem,mcp_server_topic_repos,58724,,repositories,2026-12-19T14:51:04Z
-github_ecosystem,mcp_security_repos,8431,,repositories,2026-12-19T14:51:04Z
-github_ecosystem,n8n_topic_repos,18671,,repositories,2026-12-19T14:51:04Z
-github_ecosystem,supabase_topic_repos,40137,,repositories,2026-12-19T14:51:04Z
-github_ecosystem,supabase_rls_repos,3357,,repositories,2026-12-19T14:51:04Z
-github_ecosystem,webhook_dlq_repos,294,,repositories,2026-12-19T14:51:04Z
+summary,total_servers_analyzed,50000,100.0,servers,2026-12-20T15:00:33Z
+summary,pages_fetched,500,,pages,2026-12-20T15:00:33Z
+summary,complete_registry_scan,false,,boolean,2026-12-20T15:00:33Z
+transport_distribution,streamable_http,41272,82.54,servers,2026-12-20T15:00:33Z
+transport_distribution,stdio,10080,20.16,servers,2026-12-20T15:00:33Z
+transport_distribution,sse_legacy,787,1.57,servers,2026-12-20T15:00:33Z
+transport_distribution,remote_only,39609,79.22,servers,2026-12-20T15:00:33Z
+transport_distribution,local_only,7836,15.67,servers,2026-12-20T15:00:33Z
+transport_distribution,hybrid_remote_and_local,2244,4.49,servers,2026-12-20T15:00:33Z
+transport_distribution,unspecified,311,0.62,servers,2026-12-20T15:00:33Z
+auth_security,remote_servers_total,41695,,servers,2026-12-20T15:00:33Z
+auth_security,remote_with_explicit_auth_headers,8465,20.3,servers,2026-12-20T15:00:33Z
+auth_security,packaged_servers_total,10195,,servers,2026-12-20T15:00:33Z
+auth_security,packaged_with_secret_env_vars,3761,36.89,servers,2026-12-20T15:00:33Z
+auth_security,open_source_repo_linked,21428,42.86,servers,2026-12-20T15:00:33Z
+auth_security,https_remote_endpoints,43278,,endpoints,2026-12-20T15:00:33Z
+auth_security,non_https_remote_endpoints,0,,endpoints,2026-12-20T15:00:33Z
+package_registries,npm,6752,,packages,2026-12-20T15:00:33Z
+package_registries,pypi,2452,,packages,2026-12-20T15:00:33Z
+package_registries,oci,1559,,packages,2026-12-20T15:00:33Z
+package_registries,mcpb,1121,,packages,2026-12-20T15:00:33Z
+package_registries,nuget,85,,packages,2026-12-20T15:00:33Z
+package_registries,cargo,74,,packages,2026-12-20T15:00:33Z
+top_categories,Other / General,16607,33.21,servers,2026-12-20T15:00:33Z
+top_categories,Developer Tools & Code,8944,17.89,servers,2026-12-20T15:00:33Z
+top_categories,Web Search & Scraping,6856,13.71,servers,2026-12-20T15:00:33Z
+top_categories,AI & Agent Orchestration,4952,9.9,servers,2026-12-20T15:00:33Z
+top_categories,DevOps & Infrastructure,4742,9.48,servers,2026-12-20T15:00:33Z
+top_categories,Security & Auditing,3001,6.0,servers,2026-12-20T15:00:33Z
+top_categories,Finance & Commerce,1907,3.81,servers,2026-12-20T15:00:33Z
+top_categories,Productivity & Collaboration,1003,2.01,servers,2026-12-20T15:00:33Z
+top_categories,Communication & CRM,987,1.97,servers,2026-12-20T15:00:33Z
+top_categories,Databases & Storage,657,1.31,servers,2026-12-20T15:00:33Z
+top_categories,Observability & Monitoring,344,0.69,servers,2026-12-20T15:00:33Z
+registry_growth,published_last_7_days,8272,,servers,2026-12-20T15:00:33Z
+registry_growth,published_last_30_days,22469,,servers,2026-12-20T15:00:33Z
+registry_growth,published_last_90_days,40142,,servers,2026-12-20T15:00:33Z
+monthly_publications,2026-01,80,,servers,2026-12-20T15:00:33Z
+monthly_publications,2026-02,286,,servers,2026-12-20T15:00:33Z
+monthly_publications,2026-03,375,,servers,2026-12-20T15:00:33Z
+monthly_publications,2026-04,536,,servers,2026-12-20T15:00:33Z
+monthly_publications,2026-05,875,,servers,2026-12-20T15:00:33Z
+monthly_publications,2026-06,971,,servers,2026-12-20T15:00:33Z
+monthly_publications,2026-07,1661,,servers,2026-12-20T15:00:33Z
+monthly_publications,2026-08,2526,,servers,2026-12-20T15:00:33Z
+monthly_publications,2026-09,3535,,servers,2026-12-20T15:00:33Z
+monthly_publications,2026-10,8079,,servers,2026-12-20T15:00:33Z
+monthly_publications,2026-11,13664,,servers,2026-12-20T15:00:33Z
+monthly_publications,2026-12,16983,,servers,2026-12-20T15:00:33Z
+github_ecosystem,mcp_server_topic_repos,59270,,repositories,2026-12-20T15:00:33Z
+github_ecosystem,mcp_security_repos,8505,,repositories,2026-12-20T15:00:33Z
+github_ecosystem,n8n_topic_repos,18779,,repositories,2026-12-20T15:00:33Z
+github_ecosystem,supabase_topic_repos,40397,,repositories,2026-12-20T15:00:33Z
+github_ecosystem,supabase_rls_repos,3380,,repositories,2026-12-20T15:00:33Z
+github_ecosystem,webhook_dlq_repos,293,,repositories,2026-12-20T15:00:33Z
