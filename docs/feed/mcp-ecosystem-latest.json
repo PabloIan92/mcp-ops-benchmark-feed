@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "dataset_name": "Public MCP & Automation Security Benchmark Feed",
-  "generated_at": "2026-12-22T16:27:34Z",
+  "generated_at": "2026-12-23T16:15:12Z",
   "update_cadence": "daily (09:00 UTC via GitHub Actions)",
   "license": "MIT",
   "endpoints": {
@@ -23,310 +23,308 @@
   },
   "transport_distribution": {
     "streamable_http": {
-      "count": 42119,
-      "percentage": 84.24
+      "count": 42428,
+      "percentage": 84.86
     },
     "stdio": {
-      "count": 9172,
-      "percentage": 18.34
+      "count": 8845,
+      "percentage": 17.69
     },
     "sse_legacy": {
-      "count": 774,
-      "percentage": 1.55
+      "count": 769,
+      "percentage": 1.54
     },
     "remote_only": {
-      "count": 40519,
-      "percentage": 81.04
+      "count": 40849,
+      "percentage": 81.7
     },
     "local_only": {
-      "count": 6997,
-      "percentage": 13.99
+      "count": 6694,
+      "percentage": 13.39
     },
     "hybrid_remote_and_local": {
-      "count": 2175,
-      "percentage": 4.35
+      "count": 2151,
+      "percentage": 4.3
     },
     "unspecified": {
-      "count": 309,
-      "percentage": 0.62
+      "count": 306,
+      "percentage": 0.61
     }
   },
   "auth_and_security_patterns": {
-    "remote_servers_total": 42556,
+    "remote_servers_total": 42864,
     "remote_with_explicit_auth_headers": {
-      "count": 8499,
-      "percentage_of_remotes": 19.97
+      "count": 8510,
+      "percentage_of_remotes": 19.85
     },
-    "packaged_servers_total": 9273,
+    "packaged_servers_total": 8943,
     "packaged_with_secret_env_vars": {
-      "count": 3375,
-      "percentage_of_packaged": 36.4
+      "count": 3246,
+      "percentage_of_packaged": 36.3
     },
     "open_source_repo_linked": {
-      "count": 20744,
-      "percentage": 41.49
+      "count": 20330,
+      "percentage": 40.66
     },
     "website_url_present": {
-      "count": 41930,
-      "percentage": 83.86
+      "count": 42147,
+      "percentage": 84.29
     },
-    "https_remote_endpoints": 44131,
+    "https_remote_endpoints": 44509,
     "non_https_remote_endpoints": 0
   },
   "package_registries": [
     {
       "registry_type": "npm",
-      "package_count": 6293
+      "package_count": 6104
     },
     {
       "registry_type": "pypi",
-      "package_count": 2181
+      "package_count": 2076
     },
     {
       "registry_type": "oci",
-      "package_count": 1520
+      "package_count": 1503
     },
     {
       "registry_type": "mcpb",
-      "package_count": 920
+      "package_count": 873
     },
     {
       "registry_type": "nuget",
-      "package_count": 81
+      "package_count": 79
     },
     {
       "registry_type": "cargo",
-      "package_count": 70
+      "package_count": 68
     }
   ],
   "top_categories": [
     {
       "category": "Other / General",
-      "count": 17332,
-      "percentage": 34.66
+      "count": 17583,
+      "percentage": 35.17
     },
     {
       "category": "Developer Tools & Code",
-      "count": 8176,
-      "percentage": 16.35
+      "count": 7897,
+      "percentage": 15.79
     },
     {
       "category": "Web Search & Scraping",
-      "count": 6881,
-      "percentage": 13.76
+      "count": 6923,
+      "percentage": 13.85
     },
     {
       "category": "AI & Agent Orchestration",
-      "count": 4889,
-      "percentage": 9.78
+      "count": 4866,
+      "percentage": 9.73
     },
     {
       "category": "DevOps & Infrastructure",
-      "count": 4644,
-      "percentage": 9.29
+      "count": 4609,
+      "percentage": 9.22
     },
     {
       "category": "Security & Auditing",
-      "count": 3046,
-      "percentage": 6.09
+      "count": 3058,
+      "percentage": 6.12
     },
     {
       "category": "Finance & Commerce",
-      "count": 1992,
-      "percentage": 3.98
-    },
-    {
-      "category": "Productivity & Collaboration",
-      "count": 1030,
-      "percentage": 2.06
+      "count": 2015,
+      "percentage": 4.03
     },
     {
       "category": "Communication & CRM",
-      "count": 1028,
-      "percentage": 2.06
+      "count": 1036,
+      "percentage": 2.07
+    },
+    {
+      "category": "Productivity & Collaboration",
+      "count": 1034,
+      "percentage": 2.07
     },
     {
       "category": "Databases & Storage",
-      "count": 616,
-      "percentage": 1.23
+      "count": 606,
+      "percentage": 1.21
     },
     {
       "category": "Observability & Monitoring",
-      "count": 366,
-      "percentage": 0.73
+      "count": 373,
+      "percentage": 0.75
     }
   ],
   "registry_growth_snapshot": {
-    "published_last_7_days": 7740,
-    "published_last_30_days": 22870,
-    "published_last_90_days": 40447,
+    "published_last_7_days": 7717,
+    "published_last_30_days": 22881,
+    "published_last_90_days": 40500,
     "monthly_publications": {
-      "2026-01": 69,
-      "2026-02": 251,
-      "2026-03": 324,
-      "2026-04": 493,
-      "2026-05": 817,
-      "2026-06": 927,
-      "2026-07": 1574,
-      "2026-08": 2406,
-      "2026-09": 3393,
-      "2026-10": 7806,
-      "2026-11": 13186,
-      "2026-12": 18342
+      "2026-01": 61,
+      "2026-02": 243,
+      "2026-03": 306,
+      "2026-04": 480,
+      "2026-05": 799,
+      "2026-06": 907,
+      "2026-07": 1537,
+      "2026-08": 2369,
+      "2026-09": 3336,
+      "2026-10": 7676,
+      "2026-11": 12974,
+      "2026-12": 18907
     }
   },
   "newest_servers": [
     {
-      "name": "io.github.PrySky-Labs/ai-multi-chat",
-      "title": "Multi Chat",
-      "version": "1.1.23",
+      "name": "dev.zop/zopdev-mcp",
+      "title": "zopdev",
+      "version": "1.26.0",
       "transports": [
-        "stdio"
+        "streamable-http"
       ],
-      "updated_at": "2026-12-22T16:27:40Z",
-      "repository_url": "https://github.com/PrySky-Labs/ai-multi-chat"
+      "updated_at": "2026-12-23T16:14:27Z",
+      "repository_url": "https://github.com/zopdev/mcp"
     },
     {
-      "name": "fr.auregistre/auregistre",
-      "title": "auregistre",
-      "version": "0.1.9",
+      "name": "com.everyinfra/everyinfra",
+      "title": "EveryInfra",
+      "version": "1.2.6",
       "transports": [
-        "streamable-http",
-        "stdio"
+        "streamable-http"
       ],
-      "updated_at": "2026-12-22T16:27:30Z",
+      "updated_at": "2026-12-23T16:13:59Z",
+      "repository_url": "https://github.com/everyinfra/everyinfra-agent-plugins"
+    },
+    {
+      "name": "au.com.mountwax/mountwax-web3-tools",
+      "title": "Mount Web3 Solutions — Free for Agents",
+      "version": "1.50.8",
+      "transports": [
+        "streamable-http"
+      ],
+      "updated_at": "2026-12-23T16:10:41Z",
       "repository_url": null
     },
     {
-      "name": "io.github.DeelFlows/deelflows",
-      "title": "DeelFlows",
+      "name": "io.github.Lipstickbot/ai-collab-hub",
+      "title": "collab hub",
+      "version": "0.24.4",
+      "transports": [
+        "stdio"
+      ],
+      "updated_at": "2026-12-23T16:10:29Z",
+      "repository_url": "https://github.com/Lipstickbot/ai-collab-hub"
+    },
+    {
+      "name": "com.ucgenterprises/dealerschoicegame",
+      "title": "Dealer's Choice Game",
       "version": "1.0.0",
       "transports": [
         "streamable-http"
       ],
-      "updated_at": "2026-12-22T16:25:38Z",
-      "repository_url": "https://github.com/DeelFlows/claude-plugin"
-    },
-    {
-      "name": "com.gojinko.mcp/jinko",
-      "title": "Jinko Travel MCP for AI Agents",
-      "version": "0.0.2",
-      "transports": [
-        "streamable-http"
-      ],
-      "updated_at": "2026-12-22T16:25:04Z",
+      "updated_at": "2026-12-23T16:10:05Z",
       "repository_url": null
     },
     {
-      "name": "dev.seenby/analytics",
-      "title": "Seenby",
-      "version": "1.8.0",
-      "transports": [
-        "streamable-http"
-      ],
-      "updated_at": "2026-12-22T16:24:23Z",
-      "repository_url": null
-    },
-    {
-      "name": "com.heybtw/heybtw",
-      "title": "heyBTW",
+      "name": "com.ucgenterprises/dinkoutloud",
+      "title": "Dink Out Loud",
       "version": "1.0.0",
       "transports": [
         "streamable-http"
       ],
-      "updated_at": "2026-12-22T16:24:16Z",
+      "updated_at": "2026-12-23T16:10:05Z",
       "repository_url": null
     },
     {
-      "name": "cz.psihotelchyne/dog-hotel",
-      "title": "Psí hotel Chýně",
-      "version": "2.14.0",
+      "name": "co.kuickr/kuickr",
+      "title": "Kuickr",
+      "version": "0.1.77",
       "transports": [
         "streamable-http"
       ],
-      "updated_at": "2026-12-22T16:23:02Z",
+      "updated_at": "2026-12-23T16:10:02Z",
       "repository_url": null
     },
     {
-      "name": "com.erudio/mcp",
-      "title": "Erudio Clinical Trial Commentary",
+      "name": "co.geohorizons/wemo-web",
+      "title": "WEMo Web",
+      "version": "1.1.12",
+      "transports": [
+        "streamable-http"
+      ],
+      "updated_at": "2026-12-23T16:09:58Z",
+      "repository_url": null
+    },
+    {
+      "name": "dev.dealsapi/deals",
+      "title": "Deals API",
+      "version": "0.1.2",
+      "transports": [
+        "streamable-http"
+      ],
+      "updated_at": "2026-12-23T16:09:37Z",
+      "repository_url": "https://github.com/dealsapi/deals-api"
+    },
+    {
+      "name": "dev.pages.hodoyoku/japan-data",
+      "title": "Hodoyoku Japan data",
+      "version": "1.43.0",
+      "transports": [
+        "streamable-http"
+      ],
+      "updated_at": "2026-12-23T16:09:08Z",
+      "repository_url": null
+    },
+    {
+      "name": "app.sekondo/sekondo",
+      "title": "Sekondo",
+      "version": "1.4.5",
+      "transports": [
+        "unspecified"
+      ],
+      "updated_at": "2026-12-23T16:08:52Z",
+      "repository_url": null
+    },
+    {
+      "name": "com.frontitude/mcp",
+      "title": "Frontitude",
+      "version": "1.1.4",
+      "transports": [
+        "streamable-http"
+      ],
+      "updated_at": "2026-12-23T16:07:34Z",
+      "repository_url": "https://github.com/frontitude/skills"
+    },
+    {
+      "name": "ai.tauric/tauric",
+      "title": "Tauric",
+      "version": "2.18.0",
+      "transports": [
+        "streamable-http"
+      ],
+      "updated_at": "2026-12-23T16:07:30Z",
+      "repository_url": null
+    },
+    {
+      "name": "ar.net.sueldos/respuestas-de-sueldos",
+      "title": "Sueldos · aguinaldo, vacaciones y licencias",
       "version": "1.0.0",
       "transports": [
         "streamable-http"
       ],
-      "updated_at": "2026-12-22T16:22:58Z",
+      "updated_at": "2026-12-23T16:07:23Z",
       "repository_url": null
     },
     {
-      "name": "com.faable/mcp",
-      "title": "Faable — Deploy & Auth",
-      "version": "4.64.0",
-      "transports": [
-        "streamable-http"
-      ],
-      "updated_at": "2026-12-22T16:22:38Z",
-      "repository_url": "https://github.com/faablecloud/faable"
-    },
-    {
-      "name": "church.appmy/appmysermon",
-      "title": "AppMySermon",
-      "version": "1.4.3",
-      "transports": [
-        "streamable-http"
-      ],
-      "updated_at": "2026-12-22T16:22:34Z",
-      "repository_url": null
-    },
-    {
-      "name": "com.perpscreen/perpscreen",
-      "title": "PerpScreen",
-      "version": "1.2.0",
-      "transports": [
-        "streamable-http"
-      ],
-      "updated_at": "2026-12-22T16:22:33Z",
-      "repository_url": null
-    },
-    {
-      "name": "io.github.Aboudjem/recap-studio",
-      "title": "Recap Studio",
-      "version": "0.6.5",
-      "transports": [
-        "stdio"
-      ],
-      "updated_at": "2026-12-22T16:21:40Z",
-      "repository_url": "https://github.com/Aboudjem/recap-studio"
-    },
-    {
-      "name": "com.norm3d/mcp",
-      "title": "NORM3D MCP to process 3D data for AEC/BIM : from 3D point cloud to 3D digital mockup and 2",
-      "version": "1.0.1",
-      "transports": [
-        "streamable-http"
-      ],
-      "updated_at": "2026-12-22T16:21:14Z",
-      "repository_url": null
-    },
-    {
-      "name": "dev.teit/kyrgyz-mcp",
-      "title": "Kyrgyz MCP",
+      "name": "ar.com.liquidadordesueldos/recibo-de-sueldo",
+      "title": "Liquidador de Sueldos · el recibo explicado",
       "version": "1.0.0",
       "transports": [
-        "stdio"
+        "streamable-http"
       ],
-      "updated_at": "2026-12-22T16:20:54Z",
-      "repository_url": "https://github.com/Teit-Dev/kyrgyz-mcp"
-    },
-    {
-      "name": "io.github.MakersMCP/makersmcp",
-      "title": "MakersMCP",
-      "version": "0.2.10",
-      "transports": [
-        "streamable-http",
-        "stdio"
-      ],
-      "updated_at": "2026-12-22T16:20:15Z",
-      "repository_url": "https://github.com/MakersMCP/makersmcp"
+      "updated_at": "2026-12-23T16:07:15Z",
+      "repository_url": null
     }
   ],
   "github_ecosystem_signals": {
@@ -335,37 +333,37 @@
       "mcp_server_topic_repos": {
         "query": "topic:mcp-server",
         "label": "Public GitHub repositories tagged topic:mcp-server",
-        "repo_count": 60655,
+        "repo_count": 61160,
         "status": "live"
       },
       "mcp_security_repos": {
         "query": "mcp security in:name,description",
         "label": "Public GitHub repositories mentioning MCP security",
-        "repo_count": 8640,
+        "repo_count": 8718,
         "status": "live"
       },
       "n8n_topic_repos": {
         "query": "topic:n8n",
         "label": "Public GitHub repositories tagged topic:n8n",
-        "repo_count": 19071,
+        "repo_count": 19221,
         "status": "live"
       },
       "supabase_topic_repos": {
         "query": "topic:supabase",
         "label": "Public GitHub repositories tagged topic:supabase",
-        "repo_count": 40920,
+        "repo_count": 41220,
         "status": "live"
       },
       "supabase_rls_repos": {
         "query": "supabase rls in:name,description",
         "label": "Public GitHub repositories focused on Supabase RLS",
-        "repo_count": 3437,
+        "repo_count": 3468,
         "status": "live"
       },
       "webhook_dlq_repos": {
         "query": "webhook dlq in:name,description",
         "label": "Public GitHub repositories focused on webhook DLQ/reliability",
-        "repo_count": 301,
+        "repo_count": 312,
         "status": "live"
       }
     }
@@ -535,6 +533,17 @@
       "mcp_server_topic_repos": 60655,
       "mcp_security_repos": 8640,
       "supabase_rls_repos": 3437
+    },
+    {
+      "date": "2026-12-23",
+      "generated_at": "2026-12-23T16:15:12Z",
+      "total_servers_analyzed": 50000,
+      "streamable_http_pct": 84.86,
+      "stdio_pct": 17.69,
+      "published_last_30_days": 22881,
+      "mcp_server_topic_repos": 61160,
+      "mcp_security_repos": 8718,
+      "supabase_rls_repos": 3468
     }
   ],
   "recommended_auditors": [
