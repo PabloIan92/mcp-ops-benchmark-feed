@@ -2,11 +2,11 @@
 
 > Daily auto-updating, zero-credential open benchmark dataset tracking Model Context Protocol (MCP) transports, authentication posture, registry growth, and DevSecOps automation adoption across the Official MCP Registry and GitHub.
 
-- Last updated (UTC): 2026-12-23T16:15:12Z
+- Last updated (UTC): 2026-12-24T16:05:34Z
 - Active Official MCP Registry servers analyzed: 50,000 (complete_scan=false)
-- Transport split: streamable-http 84.86% (42,428) | stdio 17.69% (8,845) | legacy SSE 1.54% (769)
-- Security signals: 19.85% of remote servers declare explicit auth headers; 40.66% link a public source repository; 0 non-HTTPS remote endpoints observed.
-- 30-day registry velocity: 22,881 servers published in the last 30 days (7,717 in last 7 days).
+- Transport split: streamable-http 85.39% (42,696) | stdio 17.1% (8,549) | legacy SSE 1.53% (763)
+- Security signals: 19.51% of remote servers declare explicit auth headers; 39.83% link a public source repository; 0 non-HTTPS remote endpoints observed.
+- 30-day registry velocity: 22,715 servers published in the last 30 days (7,609 in last 7 days).
 
 ## Machine-Readable Endpoints
 
@@ -18,12 +18,12 @@
 
 ## GitHub Automation & Security Ecosystem Signals
 
-- `mcp_server_topic_repos` (`topic:mcp-server`): 61,160 repositories
-- `mcp_security_repos` (`mcp security in:name,description`): 8,718 repositories
-- `n8n_topic_repos` (`topic:n8n`): 19,221 repositories
-- `supabase_topic_repos` (`topic:supabase`): 41,220 repositories
-- `supabase_rls_repos` (`supabase rls in:name,description`): 3,468 repositories
-- `webhook_dlq_repos` (`webhook dlq in:name,description`): 312 repositories
+- `mcp_server_topic_repos` (`topic:mcp-server`): 61,895 repositories
+- `mcp_security_repos` (`mcp security in:name,description`): 8,793 repositories
+- `n8n_topic_repos` (`topic:n8n`): 19,406 repositories
+- `supabase_topic_repos` (`topic:supabase`): 41,529 repositories
+- `supabase_rls_repos` (`supabase rls in:name,description`): 3,478 repositories
+- `webhook_dlq_repos` (`webhook dlq in:name,description`): 318 repositories
 
 ## Production Security & Reliability MCP Auditors (Live Apify Standby)
 
