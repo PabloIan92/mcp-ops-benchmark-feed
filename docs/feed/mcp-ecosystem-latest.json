@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "dataset_name": "Public MCP & Automation Security Benchmark Feed",
-  "generated_at": "2026-12-31T16:57:06Z",
+  "generated_at": "2027-01-01T17:04:09Z",
   "update_cadence": "daily (09:00 UTC via GitHub Actions)",
   "license": "MIT",
   "endpoints": {
@@ -23,76 +23,76 @@
   },
   "transport_distribution": {
     "streamable_http": {
-      "count": 44849,
-      "percentage": 89.7
+      "count": 45101,
+      "percentage": 90.2
     },
     "stdio": {
-      "count": 6638,
-      "percentage": 13.28
+      "count": 6365,
+      "percentage": 12.73
     },
     "sse_legacy": {
-      "count": 347,
+      "count": 346,
       "percentage": 0.69
     },
     "remote_only": {
-      "count": 43059,
-      "percentage": 86.12
+      "count": 43324,
+      "percentage": 86.65
     },
     "local_only": {
-      "count": 4679,
-      "percentage": 9.36
+      "count": 4420,
+      "percentage": 8.84
     },
     "hybrid_remote_and_local": {
-      "count": 1959,
-      "percentage": 3.92
+      "count": 1945,
+      "percentage": 3.89
     },
     "unspecified": {
-      "count": 303,
-      "percentage": 0.61
+      "count": 311,
+      "percentage": 0.62
     }
   },
   "auth_and_security_patterns": {
-    "remote_servers_total": 44930,
+    "remote_servers_total": 45182,
     "remote_with_explicit_auth_headers": {
-      "count": 8060,
-      "percentage_of_remotes": 17.94
+      "count": 8077,
+      "percentage_of_remotes": 17.88
     },
-    "packaged_servers_total": 6700,
+    "packaged_servers_total": 6426,
     "packaged_with_secret_env_vars": {
-      "count": 2503,
-      "percentage_of_packaged": 37.36
+      "count": 2477,
+      "percentage_of_packaged": 38.55
     },
     "open_source_repo_linked": {
-      "count": 17519,
-      "percentage": 35.04
+      "count": 17234,
+      "percentage": 34.47
     },
     "website_url_present": {
-      "count": 44373,
-      "percentage": 88.75
+      "count": 44627,
+      "percentage": 89.25
     },
-    "https_remote_endpoints": 46626,
+    "https_remote_endpoints": 46889,
     "non_https_remote_endpoints": 0
   },
   "package_registries": [
     {
       "registry_type": "npm",
-      "package_count": 4854
+      "package_count": 4616
     },
     {
       "registry_type": "pypi",
-      "package_count": 1374
+      "package_count": 1352
     },
     {
       "registry_type": "oci",
-      "package_count": 1333
+      "package_count": 1141
     },
     {
       "registry_type": "mcpb",
-      "package_count": 572
+      "package_count": 555
     },
     {
       "registry_type": "nuget",
-      "package_count": 49
+      "package_count": 48
     },
     {
       "registry_type": "cargo",
@@ -102,53 +102,53 @@
   "top_categories": [
     {
       "category": "Other / General",
-      "count": 20069,
-      "percentage": 40.14
+      "count": 20272,
+      "percentage": 40.54
     },
     {
       "category": "Web Search & Scraping",
-      "count": 7086,
-      "percentage": 14.17
+      "count": 7064,
+      "percentage": 14.13
     },
     {
       "category": "Developer Tools & Code",
-      "count": 5309,
-      "percentage": 10.62
+      "count": 5092,
+      "percentage": 10.18
     },
     {
       "category": "AI & Agent Orchestration",
-      "count": 4742,
-      "percentage": 9.48
+      "count": 4750,
+      "percentage": 9.5
     },
     {
       "category": "DevOps & Infrastructure",
-      "count": 4208,
+      "count": 4210,
       "percentage": 8.42
     },
     {
       "category": "Security & Auditing",
-      "count": 3064,
-      "percentage": 6.13
+      "count": 3061,
+      "percentage": 6.12
     },
     {
       "category": "Finance & Commerce",
-      "count": 2237,
-      "percentage": 4.47
+      "count": 2257,
+      "percentage": 4.51
     },
     {
       "category": "Productivity & Collaboration",
-      "count": 1153,
-      "percentage": 2.31
+      "count": 1162,
+      "percentage": 2.32
     },
     {
       "category": "Communication & CRM",
-      "count": 1151,
-      "percentage": 2.3
+      "count": 1157,
+      "percentage": 2.31
     },
     {
       "category": "Databases & Storage",
-      "count": 550,
-      "percentage": 1.1
+      "count": 544,
+      "percentage": 1.09
     },
     {
       "category": "Observability & Monitoring",
@@ -157,174 +157,175 @@
     }
   ],
   "registry_growth_snapshot": {
-    "published_last_7_days": 6885,
-    "published_last_30_days": 23025,
-    "published_last_90_days": 41574,
+    "published_last_7_days": 6695,
+    "published_last_30_days": 22898,
+    "published_last_90_days": 41245,
     "monthly_publications": {
-      "2026-01": 46,
-      "2026-02": 156,
+      "2026-02": 147,
       "2026-03": 199,
-      "2026-04": 347,
-      "2026-05": 479,
-      "2026-06": 726,
-      "2026-07": 1189,
-      "2026-08": 1832,
-      "2026-09": 2887,
-      "2026-10": 6986,
-      "2026-11": 11472,
-      "2026-12": 23319
+      "2026-04": 340,
+      "2026-05": 468,
+      "2026-06": 720,
+      "2026-07": 1165,
+      "2026-08": 1819,
+      "2026-09": 2873,
+      "2026-10": 6936,
+      "2026-11": 11313,
+      "2026-12": 22918,
+      "2027-01": 699
     }
   },
   "newest_servers": [
     {
-      "name": "app.stringphone/string-phone",
-      "title": "String Phone",
-      "version": "1.0.112",
+      "name": "com.offlinedock.entities/entities-xml-vault",
+      "title": "entities.xml Vault reference",
+      "version": "2.0.0",
       "transports": [
         "streamable-http"
       ],
-      "updated_at": "2026-12-31T16:56:36Z",
+      "updated_at": "2027-01-01T17:04:10Z",
       "repository_url": null
     },
     {
-      "name": "ai.aimodelrouter/video-api",
-      "title": "AI Model Router — Seedance, Kling & Veo Video MCP",
-      "version": "1.0.0",
-      "transports": [
-        "streamable-http"
-      ],
-      "updated_at": "2026-12-31T16:56:03Z",
-      "repository_url": null
-    },
-    {
-      "name": "ai.tauric/tauric",
-      "title": "Tauric",
-      "version": "3.3.0",
-      "transports": [
-        "streamable-http"
-      ],
-      "updated_at": "2026-12-31T16:55:55Z",
-      "repository_url": null
-    },
-    {
-      "name": "com.openephemeris/open-ephemeris",
-      "title": "Open Ephemeris",
-      "version": "5.7.0",
-      "transports": [
-        "streamable-http"
-      ],
-      "updated_at": "2026-12-31T16:54:11Z",
-      "repository_url": "https://github.com/openephemeris/openephemeris-MCP"
-    },
-    {
-      "name": "dev.kubehenge/kubehenge",
-      "title": "Kubehenge: Kubernetes on Proxmox VE",
-      "version": "0.8.1",
-      "transports": [
-        "stdio"
-      ],
-      "updated_at": "2026-12-31T16:51:15Z",
-      "repository_url": "https://github.com/kubehenge/kubehenge"
-    },
-    {
-      "name": "ch.online-apotheke/shop",
-      "title": "Online-Apotheke.ch",
+      "name": "br.com.finjabs/jabs",
+      "title": "Jabs — calculadoras financeiras do Brasil",
       "version": "1.1.0",
       "transports": [
         "streamable-http"
       ],
-      "updated_at": "2026-12-31T16:50:19Z",
+      "updated_at": "2027-01-01T17:03:20Z",
       "repository_url": null
     },
     {
-      "name": "io.fomoapi/fomo-api",
-      "title": "FOMO API",
-      "version": "1.0.0",
+      "name": "ai.zetaloop/chase",
+      "title": "Chase AI",
+      "version": "4.16.12",
       "transports": [
         "streamable-http"
       ],
-      "updated_at": "2026-12-31T16:48:18Z",
+      "updated_at": "2027-01-01T17:02:38Z",
       "repository_url": null
     },
     {
-      "name": "com.ledgermcp/server",
-      "title": "LedgerMCP",
-      "version": "2.79.159",
+      "name": "com.sitepulsefoundry.starter/sitepulse-guard-eval",
+      "title": "SitePulse Guard & Eval by INLUX",
+      "version": "3.7.0",
       "transports": [
         "streamable-http"
       ],
-      "updated_at": "2026-12-31T16:47:13Z",
-      "repository_url": null
+      "updated_at": "2027-01-01T17:02:28Z",
+      "repository_url": "https://github.com/inlux-studio/sitepulse-scrub"
     },
     {
-      "name": "ai.powerintelligence/power-intelligence",
-      "title": "Power Intelligence",
-      "version": "1.0.0",
-      "transports": [
-        "streamable-http"
-      ],
-      "updated_at": "2026-12-31T16:46:38Z",
-      "repository_url": null
-    },
-    {
-      "name": "com.paraisovacationrentals/guest-agent",
-      "title": "Villa Paraiso Vacation Rentals",
-      "version": "1.0.0",
-      "transports": [
-        "streamable-http"
-      ],
-      "updated_at": "2026-12-31T16:44:48Z",
-      "repository_url": null
-    },
-    {
-      "name": "fr.mitoyens/pesticides",
-      "title": "Mitoyens, pesticides près de chez vous",
+      "name": "io.github.AstCrypto/nyut",
+      "title": "Nyut · 3D Material Library",
       "version": "2.1.0",
       "transports": [
         "streamable-http"
       ],
-      "updated_at": "2026-12-31T16:43:36Z",
+      "updated_at": "2027-01-01T16:59:32Z",
       "repository_url": null
     },
     {
-      "name": "expert.iolas/iolas-expert",
-      "title": "IOLAS Expert — Full Corporate Panel & Firm Governance Broker",
-      "version": "0.8.0",
+      "name": "dev.vernot/mcp",
+      "title": "VERNOT",
+      "version": "0.7.11",
       "transports": [
-        "streamable-http"
+        "stdio"
       ],
-      "updated_at": "2026-12-31T16:43:07Z",
-      "repository_url": "https://github.com/BeltSoftware/iolas-expertise"
+      "updated_at": "2027-01-01T16:59:24Z",
+      "repository_url": "https://github.com/cipherandrowhq/vernot-protocol"
     },
     {
-      "name": "expert.iolas/iolas-expert-discover",
-      "title": "IOLAS Expert — Verified Specialist & Panel Discovery",
-      "version": "0.8.0",
+      "name": "dev.modelmarket/emporion",
+      "title": "SYMMARTYS (formerly EMPORION) — compliance checks from public registers",
+      "version": "1.0.13",
       "transports": [
         "streamable-http"
       ],
-      "updated_at": "2026-12-31T16:43:07Z",
-      "repository_url": "https://github.com/BeltSoftware/iolas-expertise"
-    },
-    {
-      "name": "com.allb4u/beauty",
-      "title": "Allb4u — all best for you: Masters & Forum",
-      "version": "1.1.0",
-      "transports": [
-        "streamable-http"
-      ],
-      "updated_at": "2026-12-31T16:42:47Z",
+      "updated_at": "2027-01-01T16:58:52Z",
       "repository_url": null
     },
     {
-      "name": "design.refy/refy",
-      "title": "Refy",
-      "version": "1.51.0",
+      "name": "dev.modelmarket/mcp-security",
+      "title": "MCP security checks — WARDEN and HISTOR",
+      "version": "1.0.11",
       "transports": [
         "streamable-http"
       ],
-      "updated_at": "2026-12-31T16:41:50Z",
-      "repository_url": "https://github.com/viniciuscoimbra/refy-design"
+      "updated_at": "2027-01-01T16:58:51Z",
+      "repository_url": null
+    },
+    {
+      "name": "dev.modelmarket/weather",
+      "title": "Live weather and air quality (GAIA)",
+      "version": "1.0.3",
+      "transports": [
+        "streamable-http"
+      ],
+      "updated_at": "2027-01-01T16:58:51Z",
+      "repository_url": "https://github.com/alexar76/gaia"
+    },
+    {
+      "name": "dev.modelmarket/domains",
+      "title": "Domain availability and quotes (demo)",
+      "version": "1.0.3",
+      "transports": [
+        "streamable-http"
+      ],
+      "updated_at": "2027-01-01T16:58:51Z",
+      "repository_url": "https://github.com/alexar76/domain-operator-kit"
+    },
+    {
+      "name": "dev.modelmarket/symmartys",
+      "title": "SYMMARTYS — compliance checks from public registers",
+      "version": "1.0.12",
+      "transports": [
+        "streamable-http"
+      ],
+      "updated_at": "2027-01-01T16:58:25Z",
+      "repository_url": "https://github.com/alexar76/symmartys"
+    },
+    {
+      "name": "com.formitra/track-record",
+      "title": "Formitra Public Track Record",
+      "version": "1.0.0",
+      "transports": [
+        "streamable-http"
+      ],
+      "updated_at": "2027-01-01T16:58:14Z",
+      "repository_url": null
+    },
+    {
+      "name": "dev.pages.kaiyaku-taizen/cancellation-guide",
+      "title": "Japan Cancellation Guide (解約大全)",
+      "version": "1.0.0",
+      "transports": [
+        "streamable-http"
+      ],
+      "updated_at": "2027-01-01T16:56:20Z",
+      "repository_url": null
+    },
+    {
+      "name": "com.datavisualsolutions/us-open-data",
+      "title": "DVS US Government Open-Data Tools",
+      "version": "1.0.1",
+      "transports": [
+        "streamable-http"
+      ],
+      "updated_at": "2027-01-01T16:56:01Z",
+      "repository_url": null
+    },
+    {
+      "name": "inc.apex/apex",
+      "title": "Apex",
+      "version": "0.93.3",
+      "transports": [
+        "streamable-http",
+        "stdio"
+      ],
+      "updated_at": "2027-01-01T16:55:33Z",
+      "repository_url": "https://github.com/apex-incorporated/apex-plugin"
     }
   ],
   "github_ecosystem_signals": {
@@ -333,37 +334,37 @@
       "mcp_server_topic_repos": {
         "query": "topic:mcp-server",
         "label": "Public GitHub repositories tagged topic:mcp-server",
-        "repo_count": 66981,
+        "repo_count": 67515,
         "status": "live"
       },
       "mcp_security_repos": {
         "query": "mcp security in:name,description",
         "label": "Public GitHub repositories mentioning MCP security",
-        "repo_count": 9377,
+        "repo_count": 9453,
         "status": "live"
       },
       "n8n_topic_repos": {
         "query": "topic:n8n",
         "label": "Public GitHub repositories tagged topic:n8n",
-        "repo_count": 20531,
+        "repo_count": 20623,
         "status": "live"
       },
       "supabase_topic_repos": {
         "query": "topic:supabase",
         "label": "Public GitHub repositories tagged topic:supabase",
-        "repo_count": 43312,
+        "repo_count": 43529,
         "status": "live"
       },
       "supabase_rls_repos": {
         "query": "supabase rls in:name,description",
         "label": "Public GitHub repositories focused on Supabase RLS",
-        "repo_count": 3647,
+        "repo_count": 3661,
         "status": "live"
       },
       "webhook_dlq_repos": {
         "query": "webhook dlq in:name,description",
         "label": "Public GitHub repositories focused on webhook DLQ/reliability",
-        "repo_count": 342,
+        "repo_count": 347,
         "status": "live"
       }
     }
@@ -632,6 +633,17 @@
       "mcp_server_topic_repos": 66981,
       "mcp_security_repos": 9377,
       "supabase_rls_repos": 3647
+    },
+    {
+      "date": "2027-01-01",
+      "generated_at": "2027-01-01T17:04:09Z",
+      "total_servers_analyzed": 50000,
+      "streamable_http_pct": 90.2,
+      "stdio_pct": 12.73,
+      "published_last_30_days": 22898,
+      "mcp_server_topic_repos": 67515,
+      "mcp_security_repos": 9453,
+      "supabase_rls_repos": 3661
     }
   ],
   "recommended_auditors": [
